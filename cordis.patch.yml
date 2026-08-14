@@ -1,0 +1,5 @@
+# dsh-online-workspace bundle patch: inserts its row into the web profile.
+# Install with: dsh plugin --profile web add <this directory>
+- insert:
+    - id: dsh-online-workspace
+      name: '@dsh-external/dsh-online-workspace'
